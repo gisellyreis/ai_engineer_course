@@ -10,10 +10,23 @@ __pycache__/
 .venv/
 venv/
 .env
-
-# Materiais do curso (PDFs da plataforma, não redistribuir)
-materials/
-*.pdf
+.streamlit/secrets.toml
 
 # Notebooks vazios / rascunhos
 Untitled*.ipynb
+
+# Arquivos gerados ao rodar os notebooks (modelos treinados e bancos vetoriais)
+models/
+vectorstore/
+*.db
+
+# Configurações locais do editor
+.vscode/
+
+# Material do curso (protegido por direitos autorais) e cópias locais de referência
+*.pdf
+*.rar
+materials/
+nlp/README-2.md
+environment.md
+python_module/
