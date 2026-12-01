@@ -1,0 +1,33 @@
+# Cliente compatível com a OpenAI (usado com o Ollama) e LangChain
+openai==3.52.0
+langchain-core==1.8.1
+langchain-ollama==1.1.0
+langchain-community==0.4.2
+langchain-text-splitters==1.1.3
+beautifulsoup4==4.15.0
+pydantic==2.14.3
+tiktoken==0.14.0
+faiss-cpu==1.7.4
+
+# Hugging Face e machine learning
+transformers==4.47.1
+torch==2.5.1
+datasets==3.2.0
+evaluate==0.4.3
+accelerate==1.2.1
+sentencepiece==0.2.0
+scikit-learn==1.6.0
+
+# Dados e visualização
+pandas==2.0.0
+numpy==1.26.4
+pyarrow==18.1.0
+matplotlib==3.10.0
+seaborn==0.13.2
+clean-text==0.6.0
+
+# Jupyter
+ipywidgets==8.1.5
+ipykernel
+jupyterlab
+notebook
