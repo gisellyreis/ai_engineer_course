@@ -1,12 +1,12 @@
 # Módulo: Introdução ao NLP (Processamento de Linguagem Natural)
 
-Notebooks que fiz durante o módulo de **NLP** do *The AI Engineer Course* (365 Data Science / Udemy).
+Notebooks do módulo de **NLP** do *The AI Engineer Course* (365 Data Science).
 Cada notebook acompanha uma aula ou um exercício prático e usa Python com NLTK, spaCy, scikit-learn, Gensim e Hugging Face Transformers.
 
 ## Conteúdo
 
 | # | Notebook | Tema | Dataset |
-|---|----------|------|---------|
+| --- | --- | --- | --- |
 | 01 | [Pré-processamento de texto](notebooks/01_text_preprocessing.ipynb) | Lowercase, stopwords, regex, tokenização, stemming, lematização, n-grams | — |
 | 02 | [Prática: reviews de hotéis](notebooks/02_practical_preprocessing_hotel_reviews.ipynb) | Pipeline completo de pré-processamento | `tripadvisor_hotel_reviews.csv` |
 | 03 | [POS tagging](notebooks/03_pos_tagging.ipynb) | Classificação gramatical com spaCy | — |
@@ -24,7 +24,7 @@ Cada notebook acompanha uma aula ou um exercício prático e usa Python com NLTK
 
 ## Estrutura
 
-```
+```text
 nlp/
 ├── notebooks/         # notebooks numerados na ordem do curso
 ├── data/              # datasets CSV usados nos exercícios
@@ -32,8 +32,6 @@ nlp/
 ```
 
 ## Como rodar
-
-O ambiente usa Python 3.11 com conda:
 
 ```bash
 conda create --name nlp_course_env python=3.11
@@ -43,7 +41,7 @@ python -m spacy download en_core_web_sm
 python -m ipykernel install --user --name=nlp_course_env
 ```
 
-Depois abra o Jupyter **a partir da pasta `notebooks/`**, porque os notebooks leem os dados de `../data/`, e escolha o kernel `nlp_course_env`.
+Abra o Jupyter **a partir da pasta `notebooks/`**, porque os notebooks leem os dados de `../data/`, e escolha o kernel `nlp_course_env`.
 
 ## Créditos
 
