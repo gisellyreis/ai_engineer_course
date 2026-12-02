@@ -1,0 +1,15 @@
+# LangGraph e checkpointers
+langgraph==1.2.24
+langgraph-checkpoint-sqlite==3.1.3
+langchain-core==1.8.4
+
+# Modelo gratuito via Ollama (Qwen3)
+langchain-ollama==1.2.0
+
+# Checagem de tipos no notebook (%mypy)
+mypy==2.4.1
+mypy_ipython==20.8.0
+
+# Jupyter
+ipykernel==7.4.0
+nbconvert==7.17.2
