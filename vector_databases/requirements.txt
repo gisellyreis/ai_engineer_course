@@ -1,0 +1,13 @@
+# Banco de dados vetorial
+pinecone==10.3.0
+python-dotenv==1.2.4
+
+# Embeddings e dados
+sentence-transformers==6.3.0
+torch==2.14.1
+datasets==5.2.0
+pandas==2.3.3
+numpy==2.2.6
+
+# Jupyter
+ipykernel==7.3.0
