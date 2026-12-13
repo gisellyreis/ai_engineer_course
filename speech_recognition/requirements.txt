@@ -1,0 +1,17 @@
+# Áudio
+librosa==0.11.0
+soundfile==0.13.1
+matplotlib==3.9.4
+numpy==2.0.2
+
+# Reconhecimento de fala (Google Web Speech API e Whisper)
+SpeechRecognition==3.17.0
+openai-whisper==20250625
+torch==2.8.0
+
+# Métricas (WER e CER) e síntese de voz
+jiwer==4.0.0
+gTTS==2.5.4
+
+# Jupyter
+ipykernel==6.31.0
